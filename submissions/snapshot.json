@@ -3,16 +3,16 @@
   "content_id": "oop-python",
   "content_version": "1.0.0",
   "course_commit": "b16f5f599dca6e979ff3e2cce0c94661d670561f",
-  "generated_at": "2026-12-17T09:15:12Z",
+  "generated_at": "2026-12-17T09:18:10Z",
   "installation_id": "e5617948-b385-4ce8-b9c5-abb5c7a37028",
   "integrity_flags": [],
-  "log_head_hash": "f5f37ace765fb811667d997f5650d8175c88db2619d4fd72bd1287289a937db7",
-  "log_head_seq": 132,
-  "previous_commit": "4e14372cbc902ec39527f7d69dd19670b0ea9b98",
-  "previous_snapshot_hash": "21ec938e6b48a112cde4b3c7e9e95dbc312b83d07984107723edc1ab195b9381",
+  "log_head_hash": "ba07d5f67eb393e12fd5f1e19cbcfb109160ce5f42fbde5edcb4a99d53428d87",
+  "log_head_seq": 144,
+  "previous_commit": "b2a46efe7c0b34698e736c135d7d32193e645a0d",
+  "previous_snapshot_hash": "80ce064de41c18490d9f245a2c95e12665ffc382a0b84154da66bd2b6aab798f",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "b3af98a2-bf91-4ac2-9a4f-faca9d8b4689",
+  "snapshot_id": "67e11b54-0ea5-49dc-9d42-937105a27b48",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -31,6 +31,14 @@
       {
         "earned_at": "2026-12-17T08:11:50Z",
         "id": "module_mastered"
+      },
+      {
+        "earned_at": "2026-12-17T09:15:22Z",
+        "id": "first_mastery"
+      },
+      {
+        "earned_at": "2026-12-17T09:18:07Z",
+        "id": "course_complete"
       }
     ],
     "modules": [
@@ -774,7 +782,7 @@
           },
           {
             "activity_id": "m6-predict-dataclass",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 1,
               "score": 1
@@ -856,11 +864,14 @@
         ],
         "activities_passed": 13,
         "activities_total": 17,
-        "best_assessment": null,
+        "best_assessment": {
+          "max": 10000,
+          "score": 10000
+        },
         "module_id": "m6-advanced"
       }
     ],
-    "xp_total": 471
+    "xp_total": 486
   },
   "work_files": [
     "work/m1-classes-objects/m1-bank-account.py",
